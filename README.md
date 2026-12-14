@@ -9,3 +9,4 @@ Statische Seite ohne Build-Schritt, ausgeliefert über GitHub Pages.
 - `css/basis.css` – Schriften und Grundstile
 - `fonts/` – IBM Plex, lokal eingebunden (SIL Open Font License, siehe `fonts/OFL.txt`)
 - `img/portrait.jpg` – Porträtfoto
+- `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` – Icons (Monogramm „MB“)
